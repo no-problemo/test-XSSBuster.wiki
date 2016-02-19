@@ -1,0 +1,1 @@
+Sorry to put this question here but I don't know of a better way of communicating via GitHub.  The project has a README and a licence, but no code.  Where is 'XSSBuster.js' accessed ?  Presumably from a CDN somewhere.
